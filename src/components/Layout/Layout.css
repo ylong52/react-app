@@ -1,0 +1,46 @@
+.layout {
+  /* 最小宽度390px，高度不限制 */
+  min-width: 390px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  background: #d5dc71;
+  /* 禁止横向滚动，允许纵向滚动 */
+  overflow-x: hidden;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+@media (min-width: 390px) {
+  .layout {
+    /* 大于390px时，可以占满视口宽度 */
+    max-width: 100vw;
+  }
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  max-width: 100%;
+  margin: 0 auto;
+  width: 100%;
+  /* 防止内容溢出，禁止横向滚动 */
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}

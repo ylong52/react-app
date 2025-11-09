@@ -1,0 +1,89 @@
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  background: white;
+  /* 防止卡片溢出 */
+  max-width: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  /* 禁止横向滚动 */
+  overflow-x: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background: #f5f5f5;
+  box-sizing: border-box;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* 防止图片溢出 */
+  max-width: 100%;
+  display: block;
+}
+
+.product-info {
+  padding: 15px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.product-name {
+  margin: 0 0 10px 0;
+  font-size: 1.2rem;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.product-description {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.product-price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #e74c3c;
+  /* 允许换行，防止溢出 */
+  word-wrap: break-word;
+}
+
+.add-to-cart-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  /* 允许换行 */
+  white-space: normal;
+  word-wrap: break-word;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #2980b9;
+}
